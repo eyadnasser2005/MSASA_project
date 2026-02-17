@@ -1,0 +1,12 @@
+Employee,Permission,System,SourceType,TargetType
+alice,MEMBER_OF,hr_group,User,Group
+hr_group,HAS_ACCESS,jumpbox,Group,Server
+jumpbox,SSH_TO,app_server,Server,Server
+app_server,HAS_ACCESS,prod_db,Server,Database
+bob,MEMBER_OF,it_group,User,Group
+it_group,ADMIN_OF,app_server,Group,Server
+contractor1,MEMBER_OF,temp_group,User,Group
+temp_group,HAS_ACCESS,fileshare,Group,Server
+fileshare,READ,backup_db,Server,Database
+alice,READ,confluence,User,Application
+confluence,READ,policies,Application,Document
