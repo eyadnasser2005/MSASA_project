@@ -205,3 +205,30 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+
+# --- MSASA Specifics ---
+
+# Data Seeds: Never upload your actual infrastructure/identity seeds!
+# This ignores everything in examples/seeds except the sample templates
+examples/seeds/*
+!examples/seeds/sample_seed.csv
+!examples/seeds/sample_seed.xlsx
+
+# Graph/Analysis Artifacts
+# These are generated at runtime and shouldn't be versioned
+output/
+msasa/output/*
+*.json
+*.md
+!README.md
+
+# Package/Build stuff
+dist/
+build/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
